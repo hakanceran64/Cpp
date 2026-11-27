@@ -24,12 +24,12 @@ Kurs 4 saat ve 45 ders olarak yapıldı ve not alındı. 45 * 4 = 180 saat kurs 
 ## 📊 Kod İstatistikleri
 
 <!-- ceran-loc:start -->
-> Kaynak: `ceran-loc v1.3.0` · git (.gitignore uygulandı) · 2026-08-23
+> Kaynak: `ceran-loc v1.3.0` · git (.gitignore uygulandı) · 2026-11-27
 > Hariç: ceran-loc
 
 | Dosya | Kod | Yorum | Boş | Toplam |
 |---:|---:|---:|---:|---:|
-| 81 | **32.802** | 28.931 | 11.134 | 72.867 |
+| 81 | **32.815** | 28.933 | 11.138 | 72.886 |
 
 | Uzantı | Kod | Yorum | Boş | Dosya | Pay |
 |---|---:|---:|---:|---:|---:|
@@ -37,5 +37,5 @@ Kurs 4 saat ve 45 ders olarak yapıldı ve not alındı. 45 * 4 = 180 saat kurs 
 | `.png` | 4.758 | 0 | 74 | 3 | %14 |
 | `.h` | 1.402 | 120 | 270 | 16 | %4 |
 | `.jpg` | 694 | 0 | 45 | 1 | %2 |
-| `.md` | 13 | 0 | 9 | 1 | %0 |
+| `.md` | 26 | 2 | 13 | 1 | %0 |
 <!-- ceran-loc:end -->
